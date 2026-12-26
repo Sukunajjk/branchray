@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a wrong graph, missed finding, import error or workspace problem.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use the Meridian demo or a small invented example. HTML reports embed source code. Keep reports, private archives, tokens and proprietary code out of public issues.
+  - type: input
+    id: environment
+    attributes:
+      label: Branchray version and environment
+      placeholder: v0.1.0, Windows 11, Chrome or Node.js version
+    validations:
+      required: true
+  - type: dropdown
+    id: entry
+    attributes:
+      label: How did you open the project?
+      options:
+        - Offline demo
+        - Folder
+        - ZIP
+        - CLI or generated report
+        - Development server
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the route, file names and a minimal before/after example if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Include any relevant index notes with project details removed.
+    validations:
+      required: true

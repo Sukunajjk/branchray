@@ -1,0 +1,17 @@
+node_modules/
+dist/
+bin/branchray.mjs
+release/
+artifacts/
+scratch/
+launch/
+.branchray/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.tgz
+*.branchray
+branchray.html
+.DS_Store
+.env*

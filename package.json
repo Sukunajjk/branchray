@@ -1,0 +1,86 @@
+{
+  "name": "branchray",
+  "version": "0.1.0",
+  "description": "Explore React and Laravel source graphs and review API response changes locally.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sukunajjk/branchray.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sukunajjk/branchray/issues"
+  },
+  "homepage": "https://github.com/Sukunajjk/branchray#readme",
+  "type": "module",
+  "keywords": [
+    "code-explorer",
+    "react",
+    "laravel",
+    "impact-analysis",
+    "static-analysis",
+    "typescript",
+    "php"
+  ],
+  "engines": {
+    "node": ">=22.16"
+  },
+  "bin": {
+    "branchray": "bin/branchray.mjs"
+  },
+  "files": [
+    "bin/branchray.mjs",
+    "dist/index.html",
+    "docs/banner.png",
+    "docs/walkthrough.gif",
+    "docs/workspace.png",
+    "docs/validation.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "ROADMAP.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node scripts/notices.mjs && vite build && node scripts/build-cli.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "check": "npm run test && npm run build && npm run test:e2e",
+    "format": "prettier --write src tests scripts *.ts index.html package.json tsconfig.json",
+    "format:check": "prettier --check src tests scripts *.ts index.html package.json tsconfig.json",
+    "release": "npm run check && node scripts/release.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@babel/parser": "^7.29.21",
+    "@babel/types": "^7.29.20",
+    "@fontsource-variable/geist": "^6.0.0",
+    "@fontsource-variable/geist-mono": "^6.0.0",
+    "@playwright/test": "^1.66.1",
+    "@types/estree": "^1.0.11",
+    "@types/node": "^22.20.8",
+    "@types/prismjs": "^1.26.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "diff": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "lucide-react": "^1.96.0",
+    "php-parser": "^3.7.0",
+    "prettier": "^3.10.3",
+    "prismjs": "^1.30.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.41.0",
+    "tsx": "^4.23.16",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

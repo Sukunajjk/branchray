@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a new analysis pattern or a workspace improvement.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to trace or review?
+      description: Describe where the current workflow falls short.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What would a successful result look like?
+      description: Give a small fictional example and describe the expected graph, finding or interaction.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: What should Branchray skip?
+      description: For new parser patterns, an ambiguous example helps us avoid false positives.
